@@ -2,4 +2,4 @@ Welcome to the Skyscii wiki!
 
 UML Diagram:
 
-![UML](https://sta.sh/0ttovalsp72)
+![alt text](https://raw.githubusercontent.com/MistaMishMash/Skyscii/blob/master/images/DP1_HDProject_prototypestructure.png)
