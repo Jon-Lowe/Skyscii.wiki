@@ -10,8 +10,7 @@ Decisions
 
 Actions
 =======
-* Ask Mohan about test coverage though
-    - "if we test all methods, including private methods, will that give us a better grade than if we just text public"
+* Ask Mohan about test coverage
 * Contribution report onto trello
 * Have clear progress by Friday, preferably finished by next Tuesday
 * Jon to manage Wiki
